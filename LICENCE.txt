@@ -1,0 +1,49 @@
+LICENCE D'UTILISATION — « Fondations profondes »
+=================================================
+
+Logiciel : application « Fondations profondes » (dimensionnement des fondations
+profondes par la méthode pressiométrique, NF P 94-262), fichier HTML autonome.
+
+Auteur et titulaire des droits :
+    Adama MAIGA
+    Institut International d'Ingénierie de l'Eau et de l'Environnement (2iE)
+
+© 2026 Adama MAIGA. Tous droits réservés.
+
+------------------------------------------------------------------------------
+1. PROPRIÉTÉ
+   Ce logiciel, son code, ses formules, ses textes et sa présentation sont la
+   propriété exclusive d'Adama MAIGA. Il est protégé par le droit d'auteur dès
+   sa création. La présente licence n'opère aucun transfert de propriété.
+
+2. UTILISATION AUTORISÉE
+   L'auteur accorde à toute personne qui en reçoit une copie le droit, gratuit
+   et non exclusif :
+     - d'ouvrir et d'exécuter l'application ;
+     - de l'utiliser pour réaliser des calculs de dimensionnement.
+
+3. INTERDICTIONS
+   Sauf accord écrit et préalable de l'auteur, il est interdit de :
+     - copier, reproduire ou héberger l'application, en tout ou en partie ;
+     - la modifier, l'adapter ou en créer une œuvre dérivée ;
+     - la décompiler, la désobfusquer ou tenter d'en extraire le code source
+       ou les formules ;
+     - la distribuer, la revendre, la louer ou la publier ;
+     - retirer ou masquer les mentions d'auteur et de droits.
+
+4. PATERNITÉ
+   Toute communication ou publication relative à cet outil doit citer son
+   auteur : « Adama MAIGA – 2iE ».
+
+5. ABSENCE DE GARANTIE
+   Le logiciel est fourni « en l'état », sans garantie d'aucune sorte. Les
+   résultats sont indicatifs. L'utilisateur demeure seul responsable de la
+   vérification de ses calculs, du choix des données et du respect des normes
+   et règlements applicables. L'auteur ne pourra être tenu responsable d'aucun
+   dommage résultant de l'utilisation de l'application.
+
+6. DROIT APPLICABLE
+   Tout litige relatif à la présente licence relève du droit applicable au lieu
+   de résidence de l'auteur.
+
+Pour toute demande d'autorisation : contacter l'auteur, Adama MAIGA.
